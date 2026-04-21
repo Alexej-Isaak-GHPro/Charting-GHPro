@@ -1,0 +1,25 @@
+/*
+ * File: Charting.code-workspace
+ * Project: Charting-GHPro
+ * File Created: 2026-04-21 12:54:38
+ * Author: Alexej Isaak
+ * 
+ * Last Modified: 2026-04-21 12:57:34
+ * Modified By: Alexej Isaak
+ * 
+ * Copyright 2026 - 2026 Alexej Isaak
+ */
+
+
+
+{
+	"folders": [
+		{
+			"path": "../Charting"
+		}
+	],
+	"settings": {
+		"python.terminal.activateEnvironment": true,
+		"python.defaultInterpreterPath": "D:/01_Projects/01_Python/Charting/00_Installation/venv_Charting/Scripts/python.exe"
+		}
+}
